@@ -1,0 +1,501 @@
+Respondent_ID,Age_Group,Gender,Occupation_Type,Years_Practicing,Frequency_Days_Per_Week,Preferred_Time,Avg_Duration_Minutes,Self_Reported_Stress_Level,Primary_Barrier,Used_Meditation_App
+1,25-34,Female,Tech/Corporate,0,1,Before Bed,10,8,Lack of Time,Yes
+2,18-24,Male,Student,0,0,Evening,10,9,Restless Mind/Cant Focus,Yes
+3,35-44,Female,Healthcare,5,6,Early Morning (5-7 AM),20,3,No Barrier,No
+4,25-34,Non-binary,Tech/Corporate,1,2,Early Morning (5-7 AM),15,6,Forgetfulness,Yes
+5,45-54,Male,Freelance,10,7,Morning (7-10 AM),45,2,No Barrier,No
+6,55+,Female,Unemployed/Other,12,7,Early Morning (5-7 AM),60,4,No Barrier,No
+7,25-34,Female,Tech/Corporate,2,3,Before Bed,15,5,Lack of Time,Yes
+8,18-24,Non-binary,Student,0,0,Afternoon,10,7,Lack of Time,Yes
+9,35-44,Male,Tech/Corporate,3,4,Early Morning (5-7 AM),20,4,Restless Mind/Cant Focus,No
+10,25-34,Female,Healthcare,0,1,Before Bed,10,8,Lack of Time,Yes
+11,45-54,Female,Healthcare,1,2,Morning (7-10 AM),15,6,Falling Asleep,No
+12,18-24,Male,Student,0,1,Early Morning (5-7 AM),10,7,Restless Mind/Cant Focus,Yes
+13,25-34,Female,Tech/Corporate,4,5,Early Morning (5-7 AM),20,4,No Barrier,Yes
+14,55+,Male,Unemployed/Other,0,0,Before Bed,15,8,Lack of Time,No
+15,35-44,Non-binary,Freelance,6,6,Before Bed,30,3,No Barrier,Yes
+16,18-24,Female,Student,1,2,Evening,10,6,Forgetfulness,Yes
+17,25-34,Male,Tech/Corporate,2,3,Early Morning (5-7 AM),15,5,Lack of Time,Yes
+18,45-54,Female,Unemployed/Other,15,7,Morning (7-10 AM),90,2,No Barrier,No
+19,25-34,Prefer not to say,Healthcare,0,0,Before Bed,10,9,Lack of Time,Yes
+20,18-24,Male,Student,0,1,Before Bed,15,7,Restless Mind/Cant Focus,Yes
+21,35-44,Female,Tech/Corporate,7,6,Early Morning (5-7 AM),30,3,No Barrier,No
+22,25-34,Female,Tech/Corporate,0,2,Morning (7-10 AM),10,7,Lack of Time,Yes
+23,55+,Female,Healthcare,0,1,Afternoon,15,8,Falling Asleep,No
+24,18-24,Non-binary,Student,2,3,Early Morning (5-7 AM),15,6,Forgetfulness,Yes
+25,45-54,Male,Tech/Corporate,3,4,Before Bed,20,5,Restless Mind/Cant Focus,No
+26,25-34,Female,Healthcare,5,5,Early Morning (5-7 AM),20,3,No Barrier,Yes
+27,18-24,Female,Student,0,0,Evening,10,8,Lack of Time,Yes
+28,35-44,Male,Freelance,0,0,Before Bed,10,9,Restless Mind/Cant Focus,No
+29,25-34,Female,Tech/Corporate,1,2,Early Morning (5-7 AM),15,6,Lack of Time,Yes
+30,55+,Male,Unemployed/Other,8,7,Early Morning (5-7 AM),45,3,No Barrier,No
+31,18-24,Male,Student,0,1,Before Bed,10,7,Forgetfulness,Yes
+32,45-54,Female,Healthcare,4,5,Morning (7-10 AM),20,4,No Barrier,No
+33,25-34,Non-binary,Tech/Corporate,0,0,Afternoon,10,8,Lack of Time,Yes
+34,35-44,Female,Tech/Corporate,2,3,Before Bed,15,5,Lack of Time,Yes
+35,18-24,Female,Student,1,1,Early Morning (5-7 AM),10,7,Restless Mind/Cant Focus,Yes
+36,25-34,Male,Tech/Corporate,9,7,Early Morning (5-7 AM),45,2,No Barrier,Yes
+37,55+,Female,Unemployed/Other,0,0,Evening,15,9,Lack of Time,No
+38,35-44,Male,Healthcare,11,6,Early Morning (5-7 AM),60,8,No Barrier,No
+39,25-34,Female,Freelance,0,2,Before Bed,10,6,Lack of Time,Yes
+40,18-24,Non-binary,Student,0,0,Morning (7-10 AM),10,8,Restless Mind/Cant Focus,Yes
+41,45-54,Male,Tech/Corporate,0,1,Before Bed,15,7,Lack of Time,No
+42,25-34,Female,Healthcare,3,4,Early Morning (5-7 AM),20,4,Forgetfulness,Yes
+43,18-24,Male,Student,0,1,Evening,10,7,Lack of Time,Yes
+44,35-44,Female,Tech/Corporate,0,0,Before Bed,10,9,Lack of Time,No
+45,55+,Male,Unemployed/Other,5,5,Morning (7-10 AM),30,3,No Barrier,No
+46,25-34,Prefer not to say,Tech/Corporate,2,3,Early Morning (5-7 AM),15,5,Lack of Time,Yes
+47,18-24,Female,Student,0,0,Before Bed,10,8,Restless Mind/Cant Focus,Yes
+48,45-54,Female,Healthcare,6,6,Before Bed,30,3,No Barrier,No
+49,25-34,Male,Tech/Corporate,0,1,Afternoon,15,7,Lack of Time,Yes
+50,35-44,Non-binary,Freelance,1,2,Early Morning (5-7 AM),10,6,Forgetfulness,Yes
+51,18-24,Male,Student,0,0,Before Bed,10,9,Lack of Time,Yes
+52,25-34,Female,Tech/Corporate,4,5,Early Morning (5-7 AM),20,3,No Barrier,Yes
+53,55+,Female,Unemployed/Other,0,1,Evening,10,8,Falling Asleep,No
+54,35-44,Male,Healthcare,0,0,Before Bed,15,9,Lack of Time,No
+55,18-24,Female,Student,0,2,Morning (7-10 AM),10,6,Restless Mind/Cant Focus,Yes
+56,25-34,Male,Tech/Corporate,2,3,Early Morning (5-7 AM),15,5,Lack of Time,Yes
+57,45-54,Female,Tech/Corporate,3,4,Before Bed,20,4,Restless Mind/Cant Focus,No
+58,18-24,Non-binary,Student,0,0,Afternoon,10,8,Lack of Time,Yes
+59,25-34,Female,Healthcare,0,1,Before Bed,10,7,Lack of Time,Yes
+60,35-44,Male,Tech/Corporate,7,7,Early Morning (5-7 AM),30,2,No Barrier,No
+61,55+,Female,Healthcare,13,7,Early Morning (5-7 AM),60,3,No Barrier,No
+62,25-34,Prefer not to say,Freelance,0,0,Before Bed,15,9,Lack of Time,Yes
+63,18-24,Male,Student,1,2,Evening,10,6,Forgetfulness,Yes
+64,45-54,Male,Unemployed/Other,0,1,Morning (7-10 AM),10,8,Lack of Time,No
+65,25-34,Female,Tech/Corporate,5,5,Early Morning (5-7 AM),20,4,No Barrier,Yes
+66,35-44,Female,Healthcare,0,0,Before Bed,10,8,Restless Mind/Cant Focus,No
+67,18-24,Female,Student,0,1,Early Morning (5-7 AM),10,7,Lack of Time,Yes
+68,25-34,Male,Tech/Corporate,0,0,Afternoon,15,9,Lack of Time,Yes
+69,55+,Male,Unemployed/Other,2,3,Before Bed,15,6,Falling Asleep,No
+70,18-24,Non-binary,Student,0,0,Before Bed,10,8,Restless Mind/Cant Focus,Yes
+71,45-54,Female,Tech/Corporate,8,6,Morning (7-10 AM),45,3,No Barrier,No
+72,25-34,Female,Healthcare,1,2,Early Morning (5-7 AM),15,6,Lack of Time,Yes
+73,35-44,Male,Freelance,0,0,Evening,10,9,Lack of Time,No
+74,18-24,Male,Student,0,1,Before Bed,10,7,Lack of Time,Yes
+75,25-34,Female,Tech/Corporate,3,4,Early Morning (5-7 AM),20,5,Forgetfulness,Yes
+76,55+,Female,Unemployed/Other,0,0,Before Bed,15,8,Lack of Time,No
+77,18-24,Female,Student,0,2,Morning (7-10 AM),10,6,Restless Mind/Cant Focus,Yes
+78,45-54,Male,Healthcare,0,1,Afternoon,15,7,Lack of Time,No
+79,25-34,Non-binary,Tech/Corporate,0,0,Before Bed,10,9,Lack of Time,Yes
+80,35-44,Female,Tech/Corporate,4,5,Early Morning (5-7 AM),20,3,No Barrier,No
+81,18-24,Male,Student,2,3,Early Morning (5-7 AM),15,5,Lack of Time,Yes
+82,25-34,Female,Tech/Corporate,0,0,Before Bed,10,8,Restless Mind/Cant Focus,Yes
+83,55+,Male,Unemployed/Other,6,6,Early Morning (5-7 AM),30,4,No Barrier,No
+84,35-44,Prefer not to say,Healthcare,0,1,Evening,10,8,Lack of Time,No
+85,18-24,Female,Student,0,0,Before Bed,10,9,Lack of Time,Yes
+86,25-34,Male,Tech/Corporate,5,5,Morning (7-10 AM),20,4,No Barrier,Yes
+87,45-54,Female,Tech/Corporate,0,0,Afternoon,15,8,Lack of Time,No
+88,18-24,Non-binary,Student,1,2,Before Bed,10,6,Forgetfulness,Yes
+89,35-44,Male,Freelance,9,7,Early Morning (5-7 AM),45,2,No Barrier,No
+90,25-34,Female,Healthcare,0,1,Before Bed,10,7,Lack of Time,Yes
+91,55+,Female,Unemployed/Other,0,0,Before Bed,10,9,Lack of Time,No
+92,18-24,Male,Student,0,0,Early Morning (5-7 AM),10,8,Restless Mind/Cant Focus,Yes
+93,25-34,Female,Tech/Corporate,2,3,Early Morning (5-7 AM),15,5,Lack of Time,Yes
+94,45-54,Male,Healthcare,3,4,Before Bed,20,4,Restless Mind/Cant Focus,No
+95,35-44,Female,Tech/Corporate,0,0,Evening,10,9,Lack of Time,No
+96,18-24,Female,Student,0,1,Before Bed,10,7,Lack of Time,Yes
+97,25-34,Non-binary,Tech/Corporate,0,2,Morning (7-10 AM),15,6,Lack of Time,Yes
+98,55+,Male,Unemployed/Other,14,7,Early Morning (5-7 AM),75,3,No Barrier,No
+99,35-44,Male,Tech/Corporate,1,2,Early Morning (5-7 AM),15,6,Forgetfulness,No
+100,18-24,Female,Student,0,0,Afternoon,10,8,Lack of Time,Yes
+101,25-34,Female,Tech/Corporate,4,5,Before Bed,20,3,No Barrier,Yes
+102,45-54,Female,Unemployed/Other,0,0,Before Bed,15,9,Lack of Time,No
+103,18-24,Male,Student,0,1,Early Morning (5-7 AM),10,7,Restless Mind/Cant Focus,Yes
+104,25-34,Male,Healthcare,0,0,Evening,10,8,Lack of Time,Yes
+105,35-44,Non-binary,Tech/Corporate,5,6,Early Morning (5-7 AM),20,4,No Barrier,Yes
+106,55+,Female,Healthcare,0,1,Morning (7-10 AM),15,8,Falling Asleep,No
+107,18-24,Female,Student,1,2,Before Bed,10,6,Lack of Time,Yes
+108,25-34,Female,Tech/Corporate,0,0,Before Bed,10,9,Restless Mind/Cant Focus,Yes
+109,45-54,Male,Tech/Corporate,2,3,Early Morning (5-7 AM),15,5,Lack of Time,No
+110,35-44,Male,Freelance,0,0,Afternoon,15,9,Lack of Time,No
+111,18-24,Non-binary,Student,0,0,Before Bed,10,8,Lack of Time,Yes
+112,25-34,Prefer not to say,Tech/Corporate,6,6,Early Morning (5-7 AM),30,3,No Barrier,Yes
+113,55+,Male,Unemployed/Other,0,0,Evening,10,9,Lack of Time,No
+114,25-34,Female,Healthcare,0,2,Morning (7-10 AM),10,6,Lack of Time,Yes
+115,18-24,Male,Student,0,1,Before Bed,10,7,Forgetfulness,Yes
+116,45-54,Female,Healthcare,7,7,Early Morning (5-7 AM),30,2,No Barrier,No
+117,35-44,Female,Tech/Corporate,0,0,Before Bed,10,8,Restless Mind/Cant Focus,No
+118,25-34,Male,Tech/Corporate,3,4,Early Morning (5-7 AM),20,4,Lack of Time,Yes
+119,18-24,Female,Student,0,0,Afternoon,15,8,Lack of Time,Yes
+120,55+,Female,Unemployed/Other,1,2,Before Bed,15,7,Falling Asleep,No
+121,25-34,Female,Tech/Corporate,0,1,Early Morning (5-7 AM),10,7,Lack of Time,Yes
+122,45-54,Male,Freelance,0,0,Before Bed,10,9,Restless Mind/Cant Focus,No
+123,18-24,Non-binary,Student,2,3,Early Morning (5-7 AM),15,5,Lack of Time,Yes
+124,35-44,Male,Tech/Corporate,8,6,Morning (7-10 AM),45,3,No Barrier,No
+125,25-34,Female,Healthcare,0,0,Evening,10,8,Lack of Time,Yes
+126,18-24,Male,Student,0,1,Before Bed,10,7,Restless Mind/Cant Focus,Yes
+127,55+,Male,Unemployed/Other,0,0,Before Bed,15,9,Lack of Time,No
+128,25-34,Non-binary,Tech/Corporate,4,5,Early Morning (5-7 AM),20,4,No Barrier,Yes
+129,45-54,Female,Tech/Corporate,0,2,Afternoon,10,6,Lack of Time,No
+130,35-44,Female,Healthcare,0,0,Before Bed,10,8,Forgetfulness,No
+131,18-24,Female,Student,1,2,Early Morning (5-7 AM),10,6,Lack of Time,Yes
+132,25-34,Male,Tech/Corporate,0,0,Before Bed,15,9,Lack of Time,Yes
+133,55+,Female,Unemployed/Other,10,7,Early Morning (5-7 AM),60,2,No Barrier,No
+134,18-24,Male,Student,0,1,Morning (7-10 AM),10,7,Restless Mind/Cant Focus,Yes
+135,45-54,Male,Healthcare,5,5,Before Bed,20,4,No Barrier,No
+136,25-34,Female,Tech/Corporate,0,0,Evening,10,8,Lack of Time,Yes
+137,35-44,Non-binary,Freelance,0,1,Before Bed,10,7,Lack of Time,No
+138,18-24,Female,Student,0,0,Before Bed,10,9,Lack of Time,Yes
+139,25-34,Prefer not to say,Tech/Corporate,2,3,Early Morning (5-7 AM),15,5,Forgetfulness,Yes
+140,55+,Male,Unemployed/Other,0,0,Before Bed,15,8,Lack of Time,No
+141,25-34,Female,Healthcare,3,4,Early Morning (5-7 AM),20,4,No Barrier,Yes
+142,18-24,Male,Student,0,0,Afternoon,10,8,Restless Mind/Cant Focus,Yes
+143,45-54,Female,Tech/Corporate,0,1,Before Bed,10,7,Lack of Time,No
+144,35-44,Male,Tech/Corporate,6,6,Before Bed,30,3,No Barrier,No
+145,18-24,Non-binary,Student,0,2,Early Morning (5-7 AM),10,6,Lack of Time,Yes
+146,25-34,Female,Tech/Corporate,0,0,Before Bed,10,9,Lack of Time,Yes
+147,55+,Female,Healthcare,0,1,Morning (7-10 AM),15,8,Falling Asleep,No
+148,25-34,Male,Tech/Corporate,1,2,Early Morning (5-7 AM),15,6,Lack of Time,Yes
+149,18-24,Female,Student,0,0,Evening,10,8,Forgetfulness,Yes
+150,45-54,Male,Unemployed/Other,9,7,Early Morning (5-7 AM),45,2,No Barrier,No
+151,35-44,Female,Tech/Corporate,0,0,Before Bed,10,9,Lack of Time,No
+152,25-34,Non-binary,Healthcare,4,5,Early Morning (5-7 AM),20,4,No Barrier,Yes
+153,18-24,Male,Student,0,1,Before Bed,10,7,Lack of Time,Yes
+154,55+,Male,Unemployed/Other,0,0,Afternoon,15,9,Lack of Time,No
+155,25-34,Female,Tech/Corporate,0,0,Before Bed,10,8,Restless Mind/Cant Focus,Yes
+156,45-54,Female,Healthcare,2,3,Morning (7-10 AM),15,5,Lack of Time,No
+157,18-24,Female,Student,0,2,Early Morning (5-7 AM),10,6,Lack of Time,Yes
+158,35-44,Male,Freelance,0,1,Before Bed,10,7,Restless Mind/Cant Focus,No
+159,25-34,Prefer not to say,Tech/Corporate,5,5,Early Morning (5-7 AM),20,3,No Barrier,Yes
+160,18-24,Non-binary,Student,0,0,Before Bed,10,9,Lack of Time,Yes
+161,55+,Female,Unemployed/Other,0,0,Evening,10,8,Lack of Time,No
+162,25-34,Male,Tech/Corporate,0,1,Before Bed,15,7,Lack of Time,Yes
+163,45-54,Male,Tech/Corporate,0,0,Afternoon,10,9,Lack of Time,No
+164,35-44,Female,Healthcare,7,7,Early Morning (5-7 AM),30,3,No Barrier,No
+165,18-24,Female,Student,1,2,Early Morning (5-7 AM),10,6,Forgetfulness,Yes
+166,25-34,Female,Tech/Corporate,0,0,Before Bed,10,8,Restless Mind/Cant Focus,Yes
+167,55+,Male,Unemployed/Other,3,4,Before Bed,20,5,Falling Asleep,No
+168,18-24,Male,Student,0,0,Morning (7-10 AM),10,8,Lack of Time,Yes
+169,45-54,Female,Freelance,0,1,Before Bed,10,7,Lack of Time,No
+170,25-34,Non-binary,Tech/Corporate,2,3,Early Morning (5-7 AM),15,5,Lack of Time,Yes
+171,35-44,Male,Tech/Corporate,0,0,Evening,15,9,Lack of Time,No
+172,18-24,Female,Student,0,0,Before Bed,10,9,Restless Mind/Cant Focus,Yes
+173,25-34,Female,Healthcare,0,2,Early Morning (5-7 AM),10,6,Lack of Time,Yes
+174,55+,Female,Unemployed/Other,0,0,Before Bed,10,8,Lack of Time,No
+175,45-54,Male,Healthcare,11,6,Morning (7-10 AM),60,4,No Barrier,No
+176,18-24,Male,Student,0,1,Afternoon,10,7,Lack of Time,Yes
+177,25-34,Prefer not to say,Tech/Corporate,4,5,Early Morning (5-7 AM),20,3,No Barrier,Yes
+178,35-44,Female,Tech/Corporate,0,0,Before Bed,10,9,Lack of Time,No
+179,18-24,Non-binary,Student,0,0,Before Bed,10,8,Forgetfulness,Yes
+180,55+,Male,Unemployed/Other,0,1,Evening,15,8,Lack of Time,No
+181,25-34,Female,Tech/Corporate,0,0,Before Bed,10,9,Restless Mind/Cant Focus,Yes
+182,45-54,Female,Tech/Corporate,1,2,Morning (7-10 AM),15,6,Lack of Time,No
+183,18-24,Male,Student,2,3,Early Morning (5-7 AM),15,5,Lack of Time,Yes
+184,35-44,Male,Healthcare,5,5,Early Morning (5-7 AM),20,4,No Barrier,No
+185,25-34,Female,Tech/Corporate,0,0,Afternoon,10,8,Lack of Time,Yes
+186,18-24,Female,Student,0,1,Before Bed,10,7,Lack of Time,Yes
+187,55+,Female,Unemployed/Other,0,0,Before Bed,15,9,Lack of Time,No
+188,25-34,Non-binary,Tech/Corporate,0,2,Early Morning (5-7 AM),10,6,Lack of Time,Yes
+189,45-54,Male,Freelance,0,0,Evening,10,9,Restless Mind/Cant Focus,No
+190,35-44,Female,Tech/Corporate,3,4,Before Bed,20,5,Forgetfulness,No
+191,18-24,Male,Student,0,0,Before Bed,10,8,Lack of Time,Yes
+192,25-34,Female,Healthcare,6,6,Early Morning (5-7 AM),30,3,No Barrier,Yes
+193,55+,Male,Unemployed/Other,0,1,Morning (7-10 AM),10,7,Falling Asleep,No
+194,18-24,Non-binary,Student,0,0,Afternoon,10,9,Lack of Time,Yes
+195,45-54,Female,Healthcare,0,0,Before Bed,15,8,Lack of Time,No
+196,25-34,Male,Tech/Corporate,0,1,Early Morning (5-7 AM),10,7,Lack of Time,Yes
+197,35-44,Prefer not to say,Freelance,0,0,Before Bed,10,9,Restless Mind/Cant Focus,No
+198,18-24,Female,Student,1,2,Before Bed,10,6,Lack of Time,Yes
+199,25-34,Female,Tech/Corporate,0,0,Evening,15,8,Forgetfulness,Yes
+200,55+,Female,Unemployed/Other,8,7,Early Morning (5-7 AM),45,3,No Barrier,No
+201,25-34,Male,Tech/Corporate,4,5,Early Morning (5-7 AM),20,4,No Barrier,Yes
+202,18-24,Non-binary,Student,0,0,Before Bed,10,9,Lack of Time,Yes
+203,45-54,Male,Tech/Corporate,0,1,Morning (7-10 AM),10,7,Lack of Time,No
+204,35-44,Female,Healthcare,0,2,Afternoon,10,6,Lack of Time,No
+205,18-24,Female,Student,0,0,Before Bed,10,8,Restless Mind/Cant Focus,Yes
+206,25-34,Female,Tech/Corporate,2,3,Early Morning (5-7 AM),15,5,Lack of Time,Yes
+207,55+,Male,Unemployed/Other,0,0,Evening,15,9,Lack of Time,No
+208,18-24,Male,Student,0,1,Before Bed,10,7,Forgetfulness,Yes
+209,45-54,Female,Freelance,3,4,Early Morning (5-7 AM),20,4,No Barrier,No
+210,35-44,Male,Tech/Corporate,0,0,Before Bed,10,9,Lack of Time,No
+211,25-34,Non-binary,Tech/Corporate,0,0,Afternoon,10,8,Lack of Time,Yes
+212,18-24,Female,Student,1,2,Early Morning (5-7 AM),10,6,Lack of Time,Yes
+213,55+,Female,Healthcare,0,1,Before Bed,15,8,Falling Asleep,No
+214,25-34,Female,Healthcare,5,5,Morning (7-10 AM),20,3,No Barrier,Yes
+215,45-54,Male,Tech/Corporate,0,0,Before Bed,10,9,Restless Mind/Cant Focus,No
+216,18-24,Male,Student,0,0,Evening,10,8,Lack of Time,Yes
+217,35-44,Prefer not to say,Tech/Corporate,7,6,Early Morning (5-7 AM),30,2,No Barrier,No
+218,25-34,Male,Tech/Corporate,0,2,Before Bed,15,6,Lack of Time,Yes
+219,55+,Female,Unemployed/Other,0,0,Afternoon,10,9,Lack of Time,No
+220,18-24,Non-binary,Student,0,1,Before Bed,10,7,Lack of Time,Yes
+221,25-34,Female,Tech/Corporate,0,0,Before Bed,10,8,Restless Mind/Cant Focus,Yes
+222,45-54,Female,Healthcare,0,0,Morning (7-10 AM),15,9,Lack of Time,No
+223,35-44,Male,Freelance,2,3,Early Morning (5-7 AM),15,5,Forgetfulness,No
+224,18-24,Female,Student,0,0,Evening,10,9,Lack of Time,Yes
+225,25-34,Non-binary,Tech/Corporate,4,5,Early Morning (5-7 AM),20,4,No Barrier,Yes
+226,55+,Male,Unemployed/Other,15,7,Early Morning (5-7 AM),90,2,No Barrier,No
+227,18-24,Male,Student,0,1,Before Bed,10,7,Lack of Time,Yes
+228,45-54,Male,Tech/Corporate,1,2,Afternoon,15,6,Lack of Time,No
+229,25-34,Female,Healthcare,0,0,Before Bed,10,8,Restless Mind/Cant Focus,Yes
+230,35-44,Female,Tech/Corporate,0,0,Before Bed,10,9,Lack of Time,No
+231,18-24,Female,Student,0,0,Early Morning (5-7 AM),10,8,Forgetfulness,Yes
+232,25-34,Prefer not to say,Tech/Corporate,3,4,Morning (7-10 AM),20,4,No Barrier,Yes
+233,55+,Female,Unemployed/Other,0,1,Evening,15,8,Lack of Time,No
+234,18-24,Non-binary,Student,0,0,Before Bed,10,9,Lack of Time,Yes
+235,45-54,Female,Freelance,0,2,Before Bed,10,6,Lack of Time,No
+236,25-34,Male,Tech/Corporate,0,0,Afternoon,10,8,Lack of Time,Yes
+237,35-44,Male,Healthcare,5,5,Early Morning (5-7 AM),20,3,No Barrier,No
+238,18-24,Female,Student,1,2,Early Morning (5-7 AM),10,6,Lack of Time,Yes
+239,25-34,Female,Tech/Corporate,0,1,Before Bed,10,7,Restless Mind/Cant Focus,Yes
+240,55+,Male,Unemployed/Other,0,0,Before Bed,15,9,Lack of Time,No
+241,18-24,Male,Student,0,0,Morning (7-10 AM),10,8,Forgetfulness,Yes
+242,45-54,Male,Healthcare,6,6,Early Morning (5-7 AM),30,3,No Barrier,No
+243,25-34,Non-binary,Tech/Corporate,0,0,Evening,10,9,Lack of Time,Yes
+244,35-44,Female,Tech/Corporate,0,2,Before Bed,10,6,Lack of Time,No
+245,18-24,Female,Student,0,1,Before Bed,10,7,Lack of Time,Yes
+246,25-34,Female,Healthcare,2,3,Early Morning (5-7 AM),15,5,Lack of Time,Yes
+247,55+,Female,Unemployed/Other,0,0,Afternoon,10,8,Lack of Time,No
+248,18-24,Male,Student,0,0,Before Bed,10,9,Restless Mind/Cant Focus,Yes
+249,45-54,Female,Tech/Corporate,4,5,Morning (7-10 AM),20,4,No Barrier,No
+250,35-44,Prefer not to say,Freelance,0,1,Evening,15,8,Lack of Time,No
+251,25-34,Male,Tech/Corporate,0,0,Before Bed,10,9,Lack of Time,Yes
+252,18-24,Non-binary,Student,0,2,Early Morning (5-7 AM),10,6,Forgetfulness,Yes
+253,55+,Male,Unemployed/Other,1,2,Before Bed,15,7,Falling Asleep,No
+254,25-34,Female,Tech/Corporate,8,7,Early Morning (5-7 AM),45,3,No Barrier,Yes
+255,45-54,Male,Tech/Corporate,0,0,Afternoon,10,8,Lack of Time,No
+256,18-24,Female,Student,0,0,Before Bed,10,8,Lack of Time,Yes
+257,35-44,Male,Healthcare,0,1,Before Bed,10,7,Restless Mind/Cant Focus,No
+258,25-34,Non-binary,Tech/Corporate,0,0,Evening,15,9,Lack of Time,Yes
+259,18-24,Male,Student,1,2,Morning (7-10 AM),10,6,Lack of Time,Yes
+260,55+,Female,Unemployed/Other,0,0,Before Bed,10,9,Lack of Time,No
+261,25-34,Female,Healthcare,3,4,Early Morning (5-7 AM),20,4,No Barrier,Yes
+262,45-54,Female,Freelance,0,0,Afternoon,15,8,Lack of Time,No
+263,18-24,Female,Student,0,1,Before Bed,10,7,Forgetfulness,Yes
+264,35-44,Male,Tech/Corporate,9,7,Early Morning (5-7 AM),45,2,No Barrier,No
+265,25-34,Prefer not to say,Tech/Corporate,0,0,Before Bed,10,9,Restless Mind/Cant Focus,Yes
+266,18-24,Non-binary,Student,0,0,Evening,10,8,Lack of Time,Yes
+267,55+,Male,Unemployed/Other,0,2,Morning (7-10 AM),15,6,Lack of Time,No
+268,25-34,Female,Tech/Corporate,0,0,Before Bed,10,8,Lack of Time,Yes
+269,45-54,Male,Healthcare,2,3,Early Morning (5-7 AM),15,5,Lack of Time,No
+270,18-24,Male,Student,0,1,Before Bed,10,7,Restless Mind/Cant Focus,Yes
+271,35-44,Female,Tech/Corporate,0,0,Afternoon,10,9,Lack of Time,No
+272,25-34,Female,Tech/Corporate,5,5,Early Morning (5-7 AM),20,3,No Barrier,Yes
+273,55+,Female,Unemployed/Other,0,0,Before Bed,15,8,Lack of Time,No
+274,18-24,Female,Student,0,0,Morning (7-10 AM),10,9,Forgetfulness,Yes
+275,45-54,Male,Tech/Corporate,0,1,Evening,10,7,Lack of Time,No
+276,25-34,Non-binary,Tech/Corporate,0,0,Before Bed,10,8,Lack of Time,Yes
+277,35-44,Male,Freelance,4,5,Early Morning (5-7 AM),20,4,No Barrier,No
+278,18-24,Male,Student,0,2,Before Bed,10,6,Lack of Time,Yes
+279,25-34,Female,Healthcare,0,0,Afternoon,15,9,Lack of Time,Yes
+280,55+,Male,Unemployed/Other,12,7,Early Morning (5-7 AM),60,3,No Barrier,No
+281,18-24,Non-binary,Student,0,0,Before Bed,10,8,Restless Mind/Cant Focus,Yes
+282,45-54,Female,Healthcare,0,1,Morning (7-10 AM),10,7,Lack of Time,No
+283,25-34,Prefer not to say,Tech/Corporate,1,2,Early Morning (5-7 AM),15,6,Lack of Time,Yes
+284,35-44,Female,Tech/Corporate,0,0,Evening,10,9,Lack of Time,No
+285,18-24,Female,Student,0,0,Before Bed,10,9,Forgetfulness,Yes
+286,25-34,Male,Tech/Corporate,6,6,Before Bed,30,3,No Barrier,Yes
+287,55+,Female,Unemployed/Other,0,0,Afternoon,10,8,Lack of Time,No
+288,18-24,Male,Student,0,1,Before Bed,10,7,Lack of Time,Yes
+289,45-54,Male,Freelance,0,0,Morning (7-10 AM),15,9,Restless Mind/Cant Focus,No
+290,35-44,Non-binary,Healthcare,0,2,Early Morning (5-7 AM),10,6,Lack of Time,No
+291,25-34,Female,Tech/Corporate,0,0,Before Bed,10,8,Lack of Time,Yes
+292,18-24,Female,Student,2,3,Evening,15,5,Lack of Time,Yes
+293,55+,Male,Unemployed/Other,0,1,Before Bed,15,8,Falling Asleep,No
+294,25-34,Male,Tech/Corporate,3,4,Early Morning (5-7 AM),20,4,No Barrier,Yes
+295,45-54,Female,Tech/Corporate,0,0,Afternoon,10,9,Lack of Time,No
+296,18-24,Non-binary,Student,0,0,Before Bed,10,8,Forgetfulness,Yes
+297,35-44,Male,Tech/Corporate,0,0,Before Bed,10,9,Lack of Time,No
+298,25-34,Female,Healthcare,0,1,Early Morning (5-7 AM),10,7,Lack of Time,Yes
+299,55+,Female,Unemployed/Other,5,5,Morning (7-10 AM),20,4,No Barrier,No
+300,18-24,Male,Student,0,0,Evening,10,8,Restless Mind/Cant Focus,Yes
+301,25-34,Non-binary,Tech/Corporate,4,5,Before Bed,20,3,No Barrier,Yes
+302,45-54,Male,Healthcare,0,0,Morning (7-10 AM),15,9,Lack of Time,No
+303,18-24,Female,Student,0,1,Before Bed,10,7,Lack of Time,Yes
+304,35-44,Female,Tech/Corporate,0,2,Afternoon,10,6,Lack of Time,No
+305,25-34,Female,Tech/Corporate,0,0,Before Bed,10,8,Restless Mind/Cant Focus,Yes
+306,55+,Male,Unemployed/Other,0,0,Evening,10,9,Lack of Time,No
+307,18-24,Male,Student,1,2,Early Morning (5-7 AM),10,6,Forgetfulness,Yes
+308,45-54,Female,Freelance,7,6,Early Morning (5-7 AM),30,3,No Barrier,No
+309,25-34,Prefer not to say,Tech/Corporate,0,0,Before Bed,15,9,Lack of Time,Yes
+310,35-44,Male,Healthcare,2,3,Early Morning (5-7 AM),15,5,Lack of Time,No
+311,18-24,Non-binary,Student,0,0,Before Bed,10,8,Lack of Time,Yes
+312,25-34,Female,Tech/Corporate,5,5,Morning (7-10 AM),20,4,No Barrier,Yes
+313,55+,Female,Unemployed/Other,0,1,Afternoon,15,8,Falling Asleep,No
+314,18-24,Female,Student,0,0,Before Bed,10,9,Lack of Time,Yes
+315,45-54,Male,Tech/Corporate,0,0,Evening,10,8,Restless Mind/Cant Focus,No
+316,25-34,Male,Tech/Corporate,0,2,Before Bed,10,6,Lack of Time,Yes
+317,35-44,Non-binary,Freelance,0,0,Before Bed,10,9,Lack of Time,No
+318,18-24,Male,Student,0,1,Early Morning (5-7 AM),10,7,Forgetfulness,Yes
+319,25-34,Female,Healthcare,3,4,Early Morning (5-7 AM),20,4,No Barrier,Yes
+320,55+,Male,Unemployed/Other,0,0,Before Bed,15,9,Lack of Time,No
+321,18-24,Female,Student,0,0,Morning (7-10 AM),10,8,Lack of Time,Yes
+322,45-54,Female,Healthcare,0,1,Afternoon,10,7,Lack of Time,No
+323,25-34,Non-binary,Tech/Corporate,0,0,Before Bed,10,9,Restless Mind/Cant Focus,Yes
+324,35-44,Male,Tech/Corporate,8,7,Early Morning (5-7 AM),45,2,No Barrier,No
+325,18-24,Male,Student,2,3,Evening,15,5,Lack of Time,Yes
+326,25-34,Female,Tech/Corporate,0,0,Before Bed,10,8,Forgetfulness,Yes
+327,55+,Female,Unemployed/Other,0,2,Morning (7-10 AM),15,6,Lack of Time,No
+328,45-54,Male,Tech/Corporate,1,2,Early Morning (5-7 AM),15,6,Lack of Time,No
+329,18-24,Non-binary,Student,0,0,Before Bed,10,9,Lack of Time,Yes
+330,35-44,Female,Healthcare,4,5,Early Morning (5-7 AM),20,3,No Barrier,No
+331,25-34,Prefer not to say,Tech/Corporate,0,1,Afternoon,10,7,Lack of Time,Yes
+332,18-24,Female,Student,0,0,Before Bed,10,8,Restless Mind/Cant Focus,Yes
+333,55+,Male,Unemployed/Other,0,0,Evening,10,9,Lack of Time,No
+334,25-34,Male,Tech/Corporate,6,6,Before Bed,30,3,No Barrier,Yes
+335,45-54,Female,Freelance,0,0,Morning (7-10 AM),15,8,Lack of Time,No
+336,18-24,Male,Student,0,1,Before Bed,10,7,Forgetfulness,Yes
+337,35-44,Non-binary,Tech/Corporate,0,0,Afternoon,10,9,Lack of Time,No
+338,25-34,Female,Healthcare,0,0,Before Bed,10,8,Lack of Time,Yes
+339,18-24,Female,Student,1,2,Early Morning (5-7 AM),10,6,Lack of Time,Yes
+340,55+,Female,Unemployed/Other,9,7,Early Morning (5-7 AM),45,3,No Barrier,No
+341,25-34,Male,Tech/Corporate,0,0,Evening,15,9,Lack of Time,Yes
+342,45-54,Male,Healthcare,0,2,Before Bed,10,6,Lack of Time,No
+343,18-24,Non-binary,Student,0,0,Before Bed,10,8,Restless Mind/Cant Focus,Yes
+344,35-44,Female,Tech/Corporate,2,3,Early Morning (5-7 AM),15,5,Lack of Time,No
+345,25-34,Female,Tech/Corporate,5,5,Morning (7-10 AM),20,4,No Barrier,Yes
+346,55+,Male,Unemployed/Other,0,0,Afternoon,10,9,Lack of Time,No
+347,18-24,Male,Student,0,1,Before Bed,10,7,Forgetfulness,Yes
+348,45-54,Female,Tech/Corporate,3,4,Early Morning (5-7 AM),20,4,No Barrier,No
+349,25-34,Non-binary,Tech/Corporate,0,0,Evening,10,8,Lack of Time,Yes
+350,35-44,Prefer not to say,Freelance,0,0,Before Bed,10,9,Lack of Time,No
+351,18-24,Female,Student,0,0,Before Bed,10,9,Lack of Time,Yes
+352,25-34,Female,Healthcare,0,2,Early Morning (5-7 AM),10,6,Lack of Time,Yes
+353,55+,Female,Unemployed/Other,0,1,Morning (7-10 AM),15,8,Falling Asleep,No
+354,18-24,Male,Student,0,0,Afternoon,10,8,Restless Mind/Cant Focus,Yes
+355,45-54,Male,Tech/Corporate,10,7,Early Morning (5-7 AM),60,2,No Barrier,No
+356,25-34,Male,Tech/Corporate,4,5,Before Bed,20,3,No Barrier,Yes
+357,35-44,Female,Tech/Corporate,0,0,Evening,10,9,Lack of Time,No
+358,18-24,Non-binary,Student,0,1,Before Bed,10,7,Lack of Time,Yes
+359,25-34,Prefer not to say,Tech/Corporate,0,0,Before Bed,15,9,Forgetfulness,Yes
+360,55+,Male,Unemployed/Other,0,0,Afternoon,10,8,Lack of Time,No
+361,18-24,Female,Student,1,2,Morning (7-10 AM),10,6,Lack of Time,Yes
+362,45-54,Female,Healthcare,0,0,Before Bed,15,8,Lack of Time,No
+363,25-34,Female,Tech/Corporate,7,6,Early Morning (5-7 AM),30,3,No Barrier,Yes
+364,35-44,Male,Healthcare,0,1,Evening,10,7,Restless Mind/Cant Focus,No
+365,18-24,Male,Student,0,0,Before Bed,10,9,Lack of Time,Yes
+366,25-34,Non-binary,Tech/Corporate,0,0,Afternoon,10,8,Lack of Time,Yes
+367,55+,Female,Unemployed/Other,0,2,Before Bed,15,6,Lack of Time,No
+368,18-24,Female,Student,0,0,Morning (7-10 AM),10,8,Forgetfulness,Yes
+369,45-54,Male,Freelance,2,3,Early Morning (5-7 AM),15,5,Lack of Time,No
+370,35-44,Female,Tech/Corporate,5,5,Early Morning (5-7 AM),20,4,No Barrier,No
+371,25-34,Male,Tech/Corporate,0,0,Before Bed,10,9,Lack of Time,Yes
+372,18-24,Non-binary,Student,0,1,Evening,10,7,Restless Mind/Cant Focus,Yes
+373,55+,Male,Unemployed/Other,0,0,Afternoon,15,9,Lack of Time,No
+374,25-34,Female,Healthcare,0,0,Before Bed,10,8,Lack of Time,Yes
+375,45-54,Female,Tech/Corporate,4,5,Morning (7-10 AM),20,3,No Barrier,No
+376,18-24,Male,Student,0,2,Before Bed,10,6,Lack of Time,Yes
+377,35-44,Prefer not to say,Tech/Corporate,0,0,Evening,10,9,Lack of Time,No
+378,25-34,Non-binary,Tech/Corporate,3,4,Early Morning (5-7 AM),20,4,No Barrier,Yes
+379,18-24,Female,Student,0,0,Before Bed,10,8,Forgetfulness,Yes
+380,55+,Female,Unemployed/Other,0,1,Morning (7-10 AM),10,7,Falling Asleep,No
+381,25-34,Female,Tech/Corporate,0,0,Afternoon,15,9,Lack of Time,Yes
+382,45-54,Male,Healthcare,0,0,Before Bed,15,8,Lack of Time,No
+383,18-24,Male,Student,1,2,Early Morning (5-7 AM),10,6,Restless Mind/Cant Focus,Yes
+384,35-44,Male,Freelance,6,6,Before Bed,30,3,No Barrier,No
+385,25-34,Prefer not to say,Tech/Corporate,0,0,Before Bed,10,9,Lack of Time,Yes
+386,18-24,Non-binary,Student,0,0,Evening,10,8,Lack of Time,Yes
+387,55+,Male,Unemployed/Other,0,0,Afternoon,10,9,Lack of Time,No
+388,25-34,Female,Healthcare,8,7,Early Morning (5-7 AM),45,2,No Barrier,Yes
+389,45-54,Female,Tech/Corporate,0,1,Morning (7-10 AM),10,7,Lack of Time,No
+390,18-24,Female,Student,0,0,Before Bed,10,9,Forgetfulness,Yes
+391,35-44,Male,Tech/Corporate,0,2,Early Morning (5-7 AM),10,6,Lack of Time,No
+392,25-34,Male,Tech/Corporate,0,0,Evening,10,8,Restless Mind/Cant Focus,Yes
+393,18-24,Male,Student,0,1,Before Bed,10,7,Lack of Time,Yes
+394,55+,Female,Unemployed/Other,11,6,Early Morning (5-7 AM),60,4,No Barrier,No
+395,45-54,Male,Freelance,0,0,Afternoon,15,9,Lack of Time,No
+396,25-34,Non-binary,Tech/Corporate,2,3,Before Bed,15,5,Lack of Time,Yes
+397,18-24,Female,Student,0,0,Morning (7-10 AM),10,8,Lack of Time,Yes
+398,35-44,Female,Healthcare,4,5,Early Morning (5-7 AM),20,4,No Barrier,No
+399,25-34,Female,Tech/Corporate,0,0,Before Bed,10,9,Forgetfulness,Yes
+400,55+,Male,Unemployed/Other,0,1,Evening,15,8,Lack of Time,No
+401,18-24,Non-binary,Student,0,2,Before Bed,10,6,Lack of Time,Yes
+402,45-54,Female,Healthcare,0,0,Afternoon,15,8,Lack of Time,No
+403,25-34,Male,Tech/Corporate,5,5,Early Morning (5-7 AM),20,3,No Barrier,Yes
+404,18-24,Male,Student,0,0,Before Bed,10,9,Restless Mind/Cant Focus,Yes
+405,35-44,Prefer not to say,Tech/Corporate,0,0,Evening,10,9,Lack of Time,No
+406,25-34,Female,Tech/Corporate,0,1,Before Bed,10,7,Lack of Time,Yes
+407,55+,Female,Unemployed/Other,0,0,Morning (7-10 AM),10,8,Lack of Time,No
+408,18-24,Female,Student,1,2,Early Morning (5-7 AM),10,6,Forgetfulness,Yes
+409,45-54,Male,Tech/Corporate,3,4,Early Morning (5-7 AM),20,4,No Barrier,No
+410,25-34,Non-binary,Tech/Corporate,0,0,Afternoon,10,8,Lack of Time,Yes
+411,18-24,Male,Student,0,0,Before Bed,15,9,Lack of Time,Yes
+412,35-44,Male,Healthcare,7,7,Before Bed,30,3,No Barrier,No
+413,25-34,Female,Healthcare,0,0,Evening,10,8,Restless Mind/Cant Focus,Yes
+414,55+,Male,Unemployed/Other,0,2,Afternoon,15,6,Lack of Time,No
+415,18-24,Non-binary,Student,0,1,Before Bed,10,7,Lack of Time,Yes
+416,45-54,Female,Freelance,0,0,Morning (7-10 AM),10,9,Lack of Time,No
+417,25-34,Prefer not to say,Tech/Corporate,4,5,Early Morning (5-7 AM),20,4,No Barrier,Yes
+418,18-24,Female,Student,0,0,Before Bed,10,8,Forgetfulness,Yes
+419,35-44,Female,Tech/Corporate,0,0,Evening,10,9,Lack of Time,No
+420,25-34,Male,Tech/Corporate,0,0,Before Bed,10,9,Lack of Time,Yes
+421,55+,Female,Unemployed/Other,0,1,Morning (7-10 AM),15,8,Falling Asleep,No
+422,18-24,Male,Student,2,3,Early Morning (5-7 AM),15,5,Lack of Time,Yes
+423,45-54,Male,Healthcare,0,0,Afternoon,15,8,Lack of Time,No
+424,25-34,Female,Tech/Corporate,6,6,Before Bed,30,3,No Barrier,Yes
+425,18-24,Non-binary,Student,0,0,Before Bed,10,9,Restless Mind/Cant Focus,Yes
+426,35-44,Non-binary,Freelance,0,1,Early Morning (5-7 AM),10,7,Lack of Time,No
+427,25-34,Male,Tech/Corporate,0,0,Evening,10,8,Forgetfulness,Yes
+428,55+,Male,Unemployed/Other,0,0,Afternoon,10,9,Lack of Time,No
+429,18-24,Female,Student,0,0,Morning (7-10 AM),10,8,Lack of Time,Yes
+430,45-54,Female,Tech/Corporate,1,2,Early Morning (5-7 AM),15,6,Lack of Time,No
+431,25-34,Female,Healthcare,0,0,Before Bed,10,9,Lack of Time,Yes
+432,35-44,Male,Tech/Corporate,9,7,Early Morning (5-7 AM),45,2,No Barrier,No
+433,18-24,Male,Student,0,1,Before Bed,10,7,Restless Mind/Cant Focus,Yes
+434,25-34,Non-binary,Tech/Corporate,0,2,Afternoon,10,6,Lack of Time,Yes
+435,55+,Female,Unemployed/Other,0,0,Evening,15,8,Lack of Time,No
+436,18-24,Female,Student,0,0,Before Bed,10,9,Forgetfulness,Yes
+437,45-54,Male,Freelance,5,5,Morning (7-10 AM),20,4,No Barrier,No
+438,25-34,Female,Tech/Corporate,3,4,Early Morning (5-7 AM),20,4,No Barrier,Yes
+439,18-24,Non-binary,Student,0,0,Before Bed,10,8,Lack of Time,Yes
+440,35-44,Prefer not to say,Healthcare,0,0,Afternoon,10,9,Lack of Time,No
+441,25-34,Male,Tech/Corporate,0,0,Before Bed,15,9,Lack of Time,Yes
+442,55+,Male,Unemployed/Other,0,1,Morning (7-10 AM),10,7,Falling Asleep,No
+443,18-24,Female,Student,1,2,Early Morning (5-7 AM),10,6,Lack of Time,Yes
+444,45-54,Female,Healthcare,0,0,Evening,15,8,Lack of Time,No
+445,25-34,Female,Tech/Corporate,0,0,Before Bed,10,9,Restless Mind/Cant Focus,Yes
+446,35-44,Male,Tech/Corporate,0,2,Early Morning (5-7 AM),10,6,Lack of Time,No
+447,18-24,Male,Student,0,0,Afternoon,10,8,Forgetfulness,Yes
+448,25-34,Non-binary,Tech/Corporate,7,6,Before Bed,30,3,No Barrier,Yes
+449,55+,Female,Unemployed/Other,0,0,Evening,10,9,Lack of Time,No
+450,45-54,Male,Tech/Corporate,13,7,Early Morning (5-7 AM),75,2,No Barrier,No
+451,18-24,Non-binary,Student,0,1,Before Bed,10,7,Lack of Time,Yes
+452,25-34,Female,Healthcare,0,0,Morning (7-10 AM),10,8,Lack of Time,Yes
+453,35-44,Female,Freelance,2,3,Early Morning (5-7 AM),15,5,Lack of Time,No
+454,18-24,Female,Student,0,0,Before Bed,15,9,Restless Mind/Cant Focus,Yes
+455,25-34,Prefer not to say,Tech/Corporate,4,5,Early Morning (5-7 AM),20,4,No Barrier,Yes
+456,55+,Male,Unemployed/Other,0,0,Afternoon,10,8,Lack of Time,No
+457,18-24,Male,Student,0,0,Evening,10,9,Lack of Time,Yes
+458,45-54,Female,Tech/Corporate,0,1,Before Bed,10,7,Lack of Time,No
+459,25-34,Male,Tech/Corporate,0,0,Before Bed,10,8,Forgetfulness,Yes
+460,35-44,Non-binary,Healthcare,8,7,Before Bed,45,3,No Barrier,No
+461,18-24,Female,Student,0,2,Morning (7-10 AM),10,6,Lack of Time,Yes
+462,25-34,Female,Tech/Corporate,0,0,Afternoon,15,9,Lack of Time,Yes
+463,55+,Female,Unemployed/Other,0,1,Evening,15,8,Falling Asleep,No
+464,18-24,Male,Student,0,0,Before Bed,10,9,Restless Mind/Cant Focus,Yes
+465,45-54,Male,Healthcare,0,0,Afternoon,10,8,Lack of Time,No
+466,25-34,Non-binary,Tech/Corporate,5,5,Early Morning (5-7 AM),20,3,No Barrier,Yes
+467,35-44,Male,Tech/Corporate,0,0,Before Bed,10,9,Lack of Time,No
+468,18-24,Female,Student,1,2,Early Morning (5-7 AM),10,6,Forgetfulness,Yes
+469,25-34,Female,Healthcare,0,0,Before Bed,10,8,Lack of Time,Yes
+470,55+,Male,Unemployed/Other,0,0,Morning (7-10 AM),15,9,Lack of Time,No
+471,18-24,Non-binary,Student,0,0,Evening,10,8,Lack of Time,Yes
+472,45-54,Female,Freelance,6,6,Early Morning (5-7 AM),30,3,No Barrier,No
+473,25-34,Prefer not to say,Tech/Corporate,0,1,Afternoon,10,7,Lack of Time,Yes
+474,18-24,Male,Student,0,0,Before Bed,10,9,Restless Mind/Cant Focus,Yes
+475,35-44,Female,Tech/Corporate,0,2,Early Morning (5-7 AM),10,6,Lack of Time,No
+476,25-34,Female,Tech/Corporate,3,4,Before Bed,20,4,No Barrier,Yes
+477,55+,Female,Unemployed/Other,14,7,Early Morning (5-7 AM),75,3,No Barrier,No
+478,18-24,Female,Student,0,0,Morning (7-10 AM),10,8,Forgetfulness,Yes
+479,45-54,Male,Tech/Corporate,0,0,Evening,15,9,Lack of Time,No
+480,25-34,Male,Tech/Corporate,0,0,Before Bed,10,9,Lack of Time,Yes
+481,18-24,Non-binary,Student,0,1,Before Bed,10,7,Lack of Time,Yes
+482,35-44,Male,Healthcare,0,0,Afternoon,10,8,Restless Mind/Cant Focus,No
+483,25-34,Female,Tech/Corporate,10,7,Early Morning (5-7 AM),60,2,No Barrier,Yes
+484,55+,Male,Unemployed/Other,0,0,Evening,10,9,Lack of Time,No
+485,18-24,Male,Student,0,0,Before Bed,10,8,Lack of Time,Yes
+486,45-54,Female,Healthcare,0,1,Morning (7-10 AM),10,7,Lack of Time,No
+487,25-34,Non-binary,Tech/Corporate,0,0,Afternoon,15,9,Forgetfulness,Yes
+488,18-24,Female,Student,2,3,Early Morning (5-7 AM),15,5,Lack of Time,Yes
+489,35-44,Prefer not to say,Freelance,4,5,Before Bed,20,4,No Barrier,No
+490,25-34,Female,Healthcare,0,0,Before Bed,10,9,Restless Mind/Cant Focus,Yes
+491,55+,Female,Unemployed/Other,0,0,Evening,10,8,Lack of Time,No
+492,18-24,Male,Student,0,0,Afternoon,10,9,Lack of Time,Yes
+493,45-54,Male,Tech/Corporate,0,2,Before Bed,10,6,Lack of Time,No
+494,25-34,Male,Tech/Corporate,6,6,Early Morning (5-7 AM),30,3,No Barrier,Yes
+495,18-24,Non-binary,Student,0,0,Before Bed,10,8,Forgetfulness,Yes
+496,35-44,Female,Tech/Corporate,0,0,Evening,15,9,Lack of Time,No
+497,25-34,Female,Tech/Corporate,0,1,Before Bed,10,7,Lack of Time,Yes
+498,55+,Male,Unemployed/Other,0,0,Morning (7-10 AM),15,9,Lack of Time,No
+499,18-24,Female,Student,0,0,Before Bed,10,8,Restless Mind/Cant Focus,Yes
+500,25-34,Prefer not to say,Tech/Corporate,12,7,Early Morning (5-7 AM),60,3,No Barrier,Yes
